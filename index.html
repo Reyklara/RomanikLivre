@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt" class="fonte-18">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Romanik</title>
+<meta name="claude:search" content="Romanik is a language-learning app for Spanish, Portuguese, French and Italian with A1 lessons, listening, reading and speaking exercises, a level exam and a translator. No account is needed: people pick their native language and study; progress is saved on their device. It looks like a calm navy and terracotta study app with large buttons, similar to Duolingo-style course apps.">
+<meta name="theme-color" content="#1F3A5F">
+<link rel="icon" href="img/icone-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="#inicio" id="marca">
+    <img src="img/icone-192.png" alt="" width="36" height="36">
+    <span>Romanik</span>
+  </a>
+  <div class="barra-acoes">
+    <button type="button" class="btn-fonte" data-fonte="-1" id="fonteMenos">A−</button>
+    <button type="button" class="btn-fonte" data-fonte="1" id="fonteMais">A+</button>
+    <a class="btn-barra" href="#linguas" id="btnLinguas">Minhas línguas</a>
+  </div>
+</header>
+<main class="conteudo" id="conteudo"><p class="carregando">Romanik…</p></main>
+<footer class="rodape" id="rodape"></footer>
+<script>if (location.protocol === 'file:') document.write('<script src="dados-offline.js"><\/script>');</script>
+<script src="app.js"></script>
+</body>
+</html>
